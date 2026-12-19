@@ -1,5 +1,7 @@
 # Text Diff Checker
 
+[![CI](https://github.com/arghhub666/text-diff-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/text-diff-checker/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/text-diff-checker)
+
 A free AI-agent skill that compares two versions of a text and
 reports exactly what changed, line by line and word by word.
 
@@ -49,3 +51,19 @@ words, numbers and dates first.
 ## Price
 
 Free on Agensi.
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `scripts/textdiff.py`
+- `references/reading-a-diff.md`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/text-diff-checker
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
